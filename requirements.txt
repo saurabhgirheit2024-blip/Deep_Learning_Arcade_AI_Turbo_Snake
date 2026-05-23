@@ -1,0 +1,6 @@
+pygame-ce
+opencv-python
+numpy
+mediapipe
+streamlit
+torch
